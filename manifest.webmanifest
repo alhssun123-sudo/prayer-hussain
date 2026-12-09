@@ -1,0 +1,90 @@
+{
+ "name": "صلاتي - مسجد عمر بن عبد العزيز",
+ "short_name": "صلاتي",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "portrait",
+ "background_color": "#020806",
+ "theme_color": "#06120e",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "الصلاة القادمة",
+   "short_name": "القادمة",
+   "description": "عرض مصغّر للأذان القادم",
+   "url": "./index.html?view=mini",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "مواقيت اليوم",
+   "short_name": "اليوم",
+   "description": "جدول مواقيت اليوم",
+   "url": "./index.html",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "مواقيت الغد",
+   "short_name": "الغد",
+   "description": "جدول مواقيت الغد",
+   "url": "./index.html?day=1",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "الإعدادات",
+   "short_name": "الإعدادات",
+   "description": "فتح الإعدادات",
+   "url": "./index.html?settings=1",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
